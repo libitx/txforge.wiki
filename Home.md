@@ -1,5 +1,4 @@
 - [[Installing and upgrading TxForge]]
-- [[Upgrading Txforge]]
 - [[Understanding Casts]]
 - [[Creating custom Casts]]
 - [[The script Tape API]]
