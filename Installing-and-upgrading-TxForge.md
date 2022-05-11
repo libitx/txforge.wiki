@@ -79,4 +79,4 @@ Previously outputs could be defined using bare objects. For example an object wi
 
 ### Redesigned `Cast` API
 
-Custom Casts created for legacy TxForge will not work in version 2. You will need to refactor them using the all new and powerful [[Creating custom Casts|Cast]] and [[Defining script templates|Tape]] APIs.
+Custom Casts created for legacy TxForge will not work in version 2. You will need to refactor them using the all new and powerful [[Cast|Creating custom Casts]] and [[Tape|Defining script templates]] APIs.
