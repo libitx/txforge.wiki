@@ -170,3 +170,22 @@ const tx = forgeTx({
   ]
 })
 ```
+
+### Raw - Raw script pass-through
+
+Sometimes you may want to use TxForge with existing scripts. We got you covered - the `Raw` Cast is for exactly this use case. Simply pass in your script as a parameter.
+
+```js
+import { forgeTx, casts } from 'txforge'
+
+const { Raw } = casts
+
+const script = '76a914a58621fd80c3abcf4f81d343f6a78dc891082d6688ac'
+
+const tx = forgeTx({
+  inputs: [...],
+  outputs: [
+    Raw.lock(10000, { script })
+  ]
+})
+```
