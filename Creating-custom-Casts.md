@@ -1,4 +1,4 @@
-TxForge ships with a collection of [[Understanding Casts|built in casts]] that are great for most common transaction use cases. However, as an adventurous and ambitious apprentice in the art of crafting transactions, you'll be pleased to hear you have access to all the tools you need to start building any kind of transaction template you can imagine.
+TxForge ships with a collection of [[built in casts|Understanding Casts]] that are great for most common transaction use cases. However, as an adventurous and ambitious apprentice in the art of crafting transactions, you'll be pleased to hear you have access to all the tools you need to start building any kind of transaction template you can imagine.
 
 ## Cast API
 
