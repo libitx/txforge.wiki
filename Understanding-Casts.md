@@ -13,6 +13,7 @@ TxForge ships with the following Casts, supporting some very common transaction 
 - [P2MS - Pay to Multi Sig](#p2ms---pay-to-multi-sig)
 - [P2RPH - Pay to R-Puzzle Hash](#p2rph---pay-to-r-puzzle-hash)
 - [OpReturn - Non-spendable data output](#opreturn---non-spendable-data-output)
+- [Raw - Raw script pass-through](#raw---raw-script-pass-through)
 
 These Casts can be accessed:
 
