@@ -89,8 +89,8 @@ class MathPuzzle extends Cast {
 
   unlockingScript({ a, b }) {
     this.script
-	  .push(num(a))
-	  .push(num(b))
+      .push(num(a))
+      .push(num(b))
   }
 }
 ```
@@ -137,7 +137,7 @@ class HashPuzzle extends Cast {
 
   unlockingScript({ secret }) {
     this.script
-	  .push(sha256(secret))
+      .push(sha256(secret))
   }
 }
 ```
