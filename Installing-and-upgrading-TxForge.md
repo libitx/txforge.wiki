@@ -3,9 +3,9 @@
 Install TxForge with `npm` or `yarn`:
 
 ```shell
-npm install txforge@beta
+npm install txforge
 # or
-yarn add txforge@beta
+yarn add txforge
 ```
 
 TxForge ships with builds for both ESM and CommonJS. Both `import` and `require()` export the same API.
@@ -15,7 +15,7 @@ import {
   createForge,    // function
   forgeTx,        // function
   Forge,          // class
-  createUTXO,     // function
+  toUTXO,         // function
   getUTXO,        // function
   UTXO,           // class
   Cast,           // class
@@ -37,10 +37,10 @@ Alternatively you can use in a browser via a CDN. Optionally you can use the bun
 
 ```html
 <script src="https://unpkg.com/@runonbitcoin/nimble"></script>
-<script src="https://unpkg.com/txforge@beta/dist/txforge.min.js"></script>
+<script src="https://unpkg.com/txforge/dist/txforge.min.js"></script>
 
 <!-- or use the bundled version which includes nimble -->
-<script src="https://unpkg.com/txforge@beta/dist/txforge.bundled.min.js"></script>
+<script src="https://unpkg.com/txforge/dist/txforge.bundled.min.js"></script>
 ```
 
 Either way, `txforge` is added to the global `window` object, providing access to the same functions and classes as specified above.
@@ -63,20 +63,20 @@ If you've used previous versions of TxForge, conceptually everything is the same
 
 Here is a summary of the main changes:
 
-### Depends on `nimble` instead of the `bsv`  JavaScript library
+### &raquo; Depends on `nimble` instead of the `bsv`  JavaScript library
 
 If your project depends heavily on Money Button's `bsv` library, it may be advisable to stick with the legacy version of TxForge - at lease until you have a clear upgrade plan.
 
 As `nimble` is lightweight, you can use it alongside `bsv` if necessary. However, the reason we have switched to `nimble` is we question whether the Money Button library is being well maintained. Long term, aiming to migrate to `nimble` may be a safer bet for your project.
 
-### Simpler functions for composing transactions
+### &raquo; Simpler functions for composing transactions
 
 TxForge 2 introduces `forgeTx()` and `createForge()` functions which are preferred over manually instantiating and working with `Forge`  instances.
 
-### Inputs and outputs must be `Cast` instances
+### &raquo; Inputs and outputs must be `Cast` instances
 
 Previously outputs could be defined using bare objects. For example an object with an `address` property would automatically be turned into a `P2PKH` Cast. This is no longer the case - every input and output must be a `Cast` instance.
 
-### Redesigned `Cast` API
+### &raquo; Redesigned `Cast` API
 
 Custom Casts created for legacy TxForge will not work in version 2. You will need to refactor them using the all new and powerful [[Cast|Creating custom Casts]] and [[Tape|Building scripts with the Tape API]] APIs.
